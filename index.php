@@ -14,7 +14,7 @@
 <script type="text/javascript" src="js/easing.js"></script>
  <script type="text/javascript">
 		jQuery(document).ready(function($) {
-			$(".scroll").click(function(event){		
+			$(".scroll").click(function(event){
 				event.preventDefault();
 				$('html,body').animate({scrollTop:$(this.hash).offset().top},1200);
 			});
@@ -58,7 +58,7 @@
 						 });
 						 });
 						 </script>
-		 
+
 						<div class="clearfix"></div>
 			</div>
 		</div>
@@ -66,7 +66,7 @@
 	<div class="content">
 			<div class="about-section" id="aboutus">
 				<div class="container">
-					<h3>welcome to the laboratory !</h3>
+					<h3>Welcome to the laboratory !</h3>
 					    <div class="about-grids">
 							<div class="col-md-4 about-grid">
 								<img src="images/p1.jpg" class="img-responsive" alt="">
@@ -87,7 +87,7 @@
 						</div>
 					</div>
 				</div>
-		
+
 	<div class="gallery" id="gallery">
 		<div class="container">
 			<h3>gallery</h3>
@@ -130,7 +130,7 @@
 							</div>
 						</a>
 					</li>
-					<li>	
+					<li>
 						<a href="images/g5.jpg" rel="title" class="b-link-stripe b-animate-go  thickbox">
 							<img src="images/g5.jpg" alt="" />
 							<div>
@@ -178,10 +178,10 @@
 					<div class="clearfix"> </div>
 				</ul>
 			</section>
-			<script type="text/javascript" src="js/jquery.hoverdir.js"></script>	
+			<script type="text/javascript" src="js/jquery.hoverdir.js"></script>
 		<script type="text/javascript">
 			$(function() {
-			
+
 				$(' #da-thumbs > li ').each( function() { $(this).hoverdir(); } );
 
 			});
@@ -204,12 +204,12 @@
 					  			containerID: 'toTop', // fading element id
 								containerHoverID: 'toTopHover', // fading element hover id
 								scrollSpeed: 1200,
-								easingType: 'linear' 
+								easingType: 'linear'
 					 		};
 							*/
-							
+
 							$().UItoTop({ easingType: 'easeOutQuart' });
-							
+
 						});
 					</script>
 				<a href="#" id="toTop" style="display: block;"> <span id="toTopHover" style="opacity: 1;"> </span></a>
