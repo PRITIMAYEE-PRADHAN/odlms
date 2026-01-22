@@ -2,7 +2,7 @@
 <!DOCTYPE HTML>
 <html>
 <head>
-<title>Online Diagnostic Lab Management System | Home Page</title>
+<title>Smart Online Diagnostic Lab System | Home Page</title>
 <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all">
 <link href="css/style.css" rel="stylesheet" type="text/css" media="all" />
 
@@ -35,10 +35,14 @@
 </head>
 <body>
 	<div class="header" id="home">
-		<div class="header-top">
+		<div class="header-top" style="position:fixed;top:0;width:100%;z-index:1000">
 			<div class="container">
 			   <div class="logo">
-				  <a href="index.php">ODLMS<span>lab</span></a>
+				  <a href="index.php">
+    <img src="images/lab-icon.jpg.png" alt="Lab Icon" class="lab-icon">
+    Smart<span>lab</span>
+</a>
+
 				</div>
 				<div class="top-menu">
 					<span class="menu"><img src="images/nav.png" alt=""/> </span>
@@ -47,7 +51,7 @@
 						<li><a href="#aboutus" class="scroll">about us</a></li>
 						<li><a href="#gallery" class="scroll">gallery</a></li>
 						<li><a href="admin/login.php">Admin</a></li>
-						<li><a href="user/login.php">Users</a></li>
+						<li><a href="user/login.php">User</a></li>
 						<li><a href="employee/login.php">Employee</a></li>
 					</ul>
 				</div>
@@ -66,22 +70,32 @@
 	<div class="content">
 			<div class="about-section" id="aboutus">
 				<div class="container">
-					<h3>welcome to the laboratory !</h3>
+					<h3>Welcome to Smart Online Diagnostic Laboratory</h3>
+                         <p style="text-align:center; margin-top:10px;">
+                          A reliable and efficient platform for managing diagnostic tests, patients, and reports online.
+                        </p>
+						<div style="text-align:center; margin-top:20px;">
+                        <a href="user/login.php" class="btn btn-primary btn-lg">
+                        Book Diagnostic Test
+                        </a>
+                        </div>
+
+
 					    <div class="about-grids">
 							<div class="col-md-4 about-grid">
 								<img src="images/p1.jpg" class="img-responsive" alt="">
-								<h4>epsum factorial</h4>
-								<p>Epsum factorial nonp quid pro quo hic escorol. Olypian quarrels et gorcongolium onp quid sic ad nauseum. Souvlaki ignitus</p>
+								<h4>Easy Online Appointment</h4>
+								<p>Patients can book diagnostic tests online without visiting the laboratory physically, saving time and effort.</p>
 							</div>
 							<div class="col-md-4 about-grid">
 								<img src="images/p2.jpg"  class="img-responsive" alt="">
-								<h4>olypian quarrels</h4>
-								<p>Epsum factorial nonp quid pro quo hic escorol. Olypian quarrels et gorcongolium onp quid sic ad nauseum. Souvlaki ignitus.</p>
+								<h4>Digital Medical Report</h4>
+								<p>Test reports are uploaded by authorized staff and can be accessed securely by patients anytime.</p>
 							</div>
 							<div class="col-md-4 about-grid">
 								<img src="images/p3.jpg"  class="img-responsive" alt="">
-								<h4>epsum factorial</h4>
-								<p>Epsum factorial nonp quid pro quo hic escorol. Olypian quarrels et gorcongolium onp quid sic ad nauseum. Souvlaki ignitus.</p>
+								<h4>Smart Laboratory Management</h4>
+								<p>The system helps administrators and employees manage appointments, tests, and patient records efficiently.</p>
 							</div>
 								<div class="clearfix"></div>
 						</div>
@@ -90,7 +104,7 @@
 		
 	<div class="gallery" id="gallery">
 		<div class="container">
-			<h3>gallery</h3>
+			<h3> Laboratory Gallery</h3>
 			<div class="gallery-grids">
 			<section>
 				<ul id="da-thumbs" class="da-thumbs">
@@ -192,10 +206,13 @@
 <!--//gallery-->
 
 
-	<div class="footer-section">
+	<div class="footer-section"  style="background-color:black;">
 						<div class="container">
-							<div class="footer-bottom">
-						<p>Online Diagnostic Lab Management System @ 2020</p>
+							<div class="footer-bottom"  style="color:white">
+						<h1>Smart Online Diagnostic Lab Management System</h1>
+                        <h3>© 2025 | Final Year BSc Computer Science Project</h3>
+
+						<h3>A web-based solution for diagnostic test booking, report management, and lab administration</h3>
 									</div>
 							<script type="text/javascript">
 						$(document).ready(function() {

@@ -51,7 +51,7 @@ body{
 }
 .header-top {
   padding: 1.5em 0;
-  background: #fee200;
+  background: #aca871;
  }
 .logo{
 	float: left;
@@ -79,7 +79,7 @@ body{
 	margin: 0 0.5em;
 }
 .top-menu ul li a {
-  color: #AB9A0C;
+  color: #ffffff;
   text-decoration: none;
   font-size: 1.1em;
   text-transform: capitalize;
@@ -1162,4 +1162,55 @@ p.smith span {
 .leave input[type="submit"] {
   width: 24%;
 }
+}body {
+    background-color: #f4f9f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background-color: #0f766e !important;
+}
+
+.navbar a {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #d1fae5 !important;
+}
+
+.btn-primary {
+    background-color: #0f766e;
+    border-color: #0f766e;
+}
+
+.btn-primary:hover {
+    background-color: #115e59;
+}.header-top {
+    background-color: #0f766e;
+}
+
+.logo a {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.about-section h3,
+.gallery h3 {
+    color: #0f766e;
+}
+
+.footer-section {
+    background-color: #0f766e;
+}
+
+.footer-section h1,
+.footer-section p {
+    color: #ffffff;
+}
+.lab-icon{
+    height:50px;
+    vertical-align:middle;
+    margin-right:10px;
 }
