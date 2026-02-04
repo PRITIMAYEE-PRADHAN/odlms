@@ -102,7 +102,8 @@ $query->bindParam(':tvid',$tvid,PDO::PARAM_STR);
      $query->execute();
       } 
 
-echo '<script>alert("Your Appointment has been taken successfully. Appointment number is "+"'.$aptnumber.'")</script>';
+echo '<script>alert("Appointment booked successfully! Your Appointment Number is: '.$aptnumber.'")</script>';
+
   }
   else
     {
@@ -117,7 +118,8 @@ echo '<script>alert("Your Appointment has been taken successfully. Appointment n
 <html lang="en">
 <head>
 	
-	<title>ODLMS || Appointment Form</title>
+	<title>Book Diagnostic Test | Smart Online Diagnostic Lab</title>
+
 	
 	<link rel="stylesheet" href="libs/bower/font-awesome/css/font-awesome.min.css">
 	<link rel="stylesheet" href="libs/bower/material-design-iconic-font/dist/css/material-design-iconic-font.css">
@@ -153,7 +155,12 @@ echo '<script>alert("Your Appointment has been taken successfully. Appointment n
 			<div class="col-md-12">
 				<div class="widget">
 					<header class="widget-header">
-						<h4 class="widget-title">Appointment</h4>
+						<h4 class="widget-title">Book Diagnostic Test Appointment</h4>
+						<p>
+                        Users can book diagnostic test appointments online by selecting required tests,
+                        preferred date and time, and uploading prescription if available.
+                        </p>
+ 
 					</header><!-- .widget-header -->
 					<hr class="widget-separator">
 					<div class="widget-body">
@@ -224,7 +231,8 @@ foreach($results as $row)
 </tbody> </table> 
               </div>
 						
-							<button type="submit" class="btn btn-primary btn-md" name="submit">Submit</button>
+							<button type="submit" class="btn btn-primary btn-md" name="submit">Book Appointment</button>
+
 
 						</form>
 					</div><!-- .widget-body -->

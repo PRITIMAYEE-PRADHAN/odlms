@@ -13,7 +13,7 @@ if (strlen($_SESSION['odlmsuid']==0)) {
 <html lang="en">
 <head>
 	
-	<title>ODLMS|| View Test Detail</title>
+	<title>My Appointments | Smart Online Diagnostic Lab</title>
 	
 	<link rel="stylesheet" href="libs/bower/font-awesome/css/font-awesome.min.css">
 	<link rel="stylesheet" href="libs/bower/material-design-iconic-font/dist/css/material-design-iconic-font.css">
@@ -52,7 +52,12 @@ if (strlen($_SESSION['odlmsuid']==0)) {
 			<div class="col-md-12">
 				<div class="widget">
 					<header class="widget-header">
-						<h4 class="widget-title">Appointment Details</h4>
+						<h4 class="widget-title">My Diagnostic Test Appointments</h4>
+                        <p>
+                        This section displays the complete history of diagnostic test appointments booked by the user,
+                        including appointment number, test details, date, time, and current status.
+                        </p>
+
 					</header><!-- .widget-header -->
 					<hr class="widget-separator">
 					<div class="widget-body">

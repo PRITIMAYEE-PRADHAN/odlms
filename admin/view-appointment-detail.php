@@ -130,15 +130,39 @@ foreach($results as $row)
 <?php } else { ?>                  <td><?php  echo htmlentities($row->AssignTo);?>
                   </td>
                   <?php } ?>       
-    <th>Date of Birth</th>
-    <td><?php  echo $row->DOB;?></td>
+    <th>Assigned Employee</th>
+<td>
+<?php 
+if($row->AssignTo==""){
+ echo "Not Assigned";
+} else {
+ echo htmlentities($row->AssignTo);
+}
+?>
+</td>
+
   </tr>
   <tr>
     <th>Apply Date</th>
     <td><?php  echo $row->PostDate;?></td>
      <th>Order Final Status</th>
 
-    <td colspan="4"> <?php  $status=$row->Status;
+    <td colspan="4">
+<?php  
+$status=$row->Status;
+
+if($status=="Approved"){
+ echo "<span style='color:green;font-weight:bold'>Approved</span>";
+}
+elseif($status=="Rejected"){
+ echo "<span style='color:red;font-weight:bold'>Rejected</span>";
+}
+else{
+ echo "<span style='color:orange;font-weight:bold'>Pending</span>";
+}
+?>
+</td>
+
     
 if($row->Status=="Approved")
 {
@@ -272,7 +296,10 @@ echo "("."by Lab".")";
 if ($status==""){
 ?> 
 <p align="center"  style="padding-top: 20px">                            
- <button class="btn btn-primary waves-effect waves-light w-lg" data-toggle="modal" data-target="#myModal">Take Action</button></p>  
+ <button class="btn btn-primary waves-effect waves-light w-lg" data-toggle="modal" data-target="#myModal">
+Update Appointment Status
+</button>
+</p>  
 
 <?php } ?>
 <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">

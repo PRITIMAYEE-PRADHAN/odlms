@@ -6,14 +6,13 @@ if (strlen($_SESSION['odlmsuid']==0)) {
   header('location:logout.php');
   } else{
 
-echo $_SESSION['odlmsuid'];
-
   ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
 	
-	<title>ODLMS - Dashboard</title>
+	<title>User Dashboard | Smart Online Diagnostic Lab System</title>
+
 	
 	<link rel="stylesheet" href="libs/bower/font-awesome/css/font-awesome.min.css">
 	<link rel="stylesheet" href="libs/bower/material-design-iconic-font/dist/css/material-design-iconic-font.css">
@@ -65,7 +64,12 @@ if($query->rowCount() > 0)
 {
 foreach($results as $row)
 {               ?>
-							<h4 style="color: blue">Welcome to ODLMS!! <?php  echo $row->FullName;?></h4>
+							<h4 style="color: blue">
+                            Welcome, <?php echo $row->FullName; ?> 👋
+                            </h4>
+							<p style="margin-top:10px;">
+                            This dashboard allows you to book diagnostic tests, track appointments, and download medical reports securely.
+                              </p>
 							<?php $cnt=$cnt+1;}} ?>
 						</div>
 					

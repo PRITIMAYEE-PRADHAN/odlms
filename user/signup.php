@@ -5,6 +5,7 @@ include('includes/dbconnection.php');
 if(isset($_POST['submit']))
   {
     $fname=$_POST['fname'];
+	$gender=$_POST['gender'];
     $mobno=$_POST['mobno'];
     $email=$_POST['email'];
     $password=md5($_POST['password']);
@@ -15,13 +16,17 @@ if(isset($_POST['submit']))
     $results = $query -> fetchAll(PDO::FETCH_OBJ);
 if($query -> rowCount() == 0)
 {
-$sql="Insert Into tbluser(FullName,MobileNumber,Email,Password)Values(:fname,:mobno,:email,:password)";
+$sql="INSERT INTO tbluser(FullName,Gender,Email,MobileNumber,Password)
+VALUES(:fname,:gender,:email,:mobno,:password)";
+
 $query = $dbh->prepare($sql);
 $query->bindParam(':fname',$fname,PDO::PARAM_STR);
+$query->bindParam(':gender',$gender,PDO::PARAM_STR);
 $query->bindParam(':email',$email,PDO::PARAM_STR);
 $query->bindParam(':mobno',$mobno,PDO::PARAM_INT);
 $query->bindParam(':password',$password,PDO::PARAM_STR);
 $query->execute();
+
 $lastInsertId = $dbh->lastInsertId();
 if($lastInsertId)
 {
@@ -73,18 +78,25 @@ echo "<script>alert('Email-id already exist. Please try again');</script>";
 	<h4 class="form-title m-b-xl text-center">Sign Up For a new Account</h4>
 	<form action="" method="post">
 		<div class="form-group">
-			<input id="fname" type="text" class="form-control" placeholder="Full Name" name="fname" required="true">
+			<input id="fname" name="fname" type="text" class="form-control" placeholder="Full Name" name="fname" required="true">
+		</div>
+		<div class="form-group">
+<label>Gender</label><br>
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+</div>
+
+
+		<div class="form-group">
+			<input id="email" name="email" type="email" class="form-control" placeholder="Email" name="email" required="true">
+		</div>
+		<div class="form-group">
+			<input id="mobno" name="mobno" type="text" class="form-control" placeholder="Mobile" name="mobno" maxlength="10" pattern="[0-9]+" required="true">
 		</div>
 
 		<div class="form-group">
-			<input id="email" type="email" class="form-control" placeholder="Email" name="email" required="true">
-		</div>
-		<div class="form-group">
-			<input id="mobno" type="text" class="form-control" placeholder="Mobile" name="mobno" maxlength="10" pattern="[0-9]+" required="true">
-		</div>
-
-		<div class="form-group">
-			<input id="password" type="password" class="form-control" placeholder="Password" name="password" required="true">
+			<input id="password"  name="password" type="password" class="form-control" placeholder="Password" name="password" required="true">
 		</div>
 
 		<input type="submit" class="btn btn-primary" value="Register" name="submit">

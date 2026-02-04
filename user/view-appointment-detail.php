@@ -13,7 +13,7 @@ if (strlen($_SESSION['odlmsuid']==0)) {
 <html lang="en">
 <head>
 	
-	<title>ODLMS|| View Appointment Detail</title>
+	<title>Appointment Details | Smart Online Diagnostic Lab</title>
 	
 	<link rel="stylesheet" href="libs/bower/font-awesome/css/font-awesome.min.css">
 	<link rel="stylesheet" href="libs/bower/material-design-iconic-font/dist/css/material-design-iconic-font.css">
@@ -64,7 +64,12 @@ popUpWin = open(URLStr,'popUpWin', 'toolbar=no,location=no,directories=no,status
 			<div class="col-md-12">
 				<div class="widget">
 					<header class="widget-header">
-						<h4 class="widget-title" style="color: blue">Appointment Details</h4>
+						<h4 class="widget-title">Diagnostic Appointment Details</h4>
+          <p>
+This page provides detailed information about a selected diagnostic appointment,
+including patient details, prescribed tests, appointment schedule, and current status.
+</p>
+
 					</header><!-- .widget-header -->
 					<hr class="widget-separator">
 					<div class="widget-body">
@@ -147,7 +152,7 @@ echo "NA";
     <th>Updation Date</th>
     <?php if($row->Status==""){ ?>
 
-                     <td><?php echo "Not Updated Yet"; ?></td>
+                     <td><?php echo "Pending Approval"; ?></td>
 <?php } else { ?>
     <td><?php  echo $row->UpdationDate;?></td>
     <?php } ?>
