@@ -10,6 +10,7 @@ if (strlen($_SESSION['odlmsuid']==0)) {
 
   ?>
 <nav id="app-navbar" class="navbar navbar-inverse navbar-fixed-top primary">
+  <?php include_once(__DIR__ . '/../../includes/shared-head.php'); ?>
   
   <!-- navbar header -->
   <div class="navbar-header">
@@ -30,7 +31,7 @@ if (strlen($_SESSION['odlmsuid']==0)) {
 
     <a href="dashboard.php" class="navbar-brand">
       <span class="brand-icon"><i class="fa fa-gg"></i></span>
-      <span class="brand-name">ODLMS</span>
+      <span class="brand-name">Smart<span style="color:#57a0ff">lab</span></span>
     </a>
   </div><!-- .navbar-header -->
   
@@ -99,6 +100,13 @@ foreach($results as $row)
         </li>
 
       </ul>
+      <!-- Header contact (moved from footer) -->
+      <div class="header-contact" style="margin-right:18px;color:rgba(255,255,255,0.85);text-align:right">
+        <div style="font-weight:600;">info@smartlab.example</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.75);">+1-555-123-4567</div>
+      </div>
+      <!-- Book Test CTA -->
+      <a href="/odlms/user/login.php" class="nav-cta" style="margin-left:12px">Book Test</a>
     </div>
   </div><!-- navbar-container -->
 </nav>

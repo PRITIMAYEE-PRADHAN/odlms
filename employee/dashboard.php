@@ -2,11 +2,11 @@
 session_start();
 error_reporting(0);
 include('includes/dbconnection.php');
-if (strlen($_SESSION['odlmseid']==0)) {
-  header('location:logout.php');
-  } else{
 
-
+if (!isset($_SESSION['odlmseid']) || strlen($_SESSION['odlmseid']) == 0) {
+    header('location:logout.php');
+    exit();
+}
 
   ?>
 <!DOCTYPE html>
@@ -187,4 +187,4 @@ $totapt=$query->rowCount();
 	<script src="assets/js/fullcalendar.js"></script>
 </body>
 </html>
-<?php }  ?>
+  ?>

@@ -1,12 +1,15 @@
 <?php
 session_start();
-error_reporting(0);
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 include('includes/dbconnection.php');
+
 
 if(isset($_POST['login'])) 
   {
     $empid=$_POST['empid'];
-    $password=md5($_POST['password']);
+    $password=md5(trim($_POST['password']));
     $sql ="SELECT ID,EmpID FROM tblemployee WHERE EmpID=:empid and Password=:password";
     $query=$dbh->prepare($sql);
     $query->bindParam(':empid',$empid,PDO::PARAM_STR);
@@ -28,7 +31,6 @@ echo "<script>alert('Invalid Details');</script>";
 }
 
 ?>
-<!doctype html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -38,10 +40,10 @@ echo "<script>alert('Invalid Details');</script>";
 
 	<link rel="stylesheet" href="libs/bower/font-awesome/css/font-awesome.min.css">
 	<link rel="stylesheet" href="libs/bower/material-design-iconic-font/dist/css/material-design-iconic-font.min.css">
-	<link rel="stylesheet" href="libs/bower/animate.css/animate.min.css">
-	<link rel="stylesheet" href="assets/css/bootstrap.css">
-	<link rel="stylesheet" href="assets/css/core.css">
-	<link rel="stylesheet" href="assets/css/misc-pages.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/core.css">
+    <link rel="stylesheet" href="assets/css/misc-pages.css">
+
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway:400,500,600,700,800,900,300">
 </head>
 <body class="simple-page">

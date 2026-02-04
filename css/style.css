@@ -44,17 +44,18 @@ body{
 	margin:0 0; 
 	font-family: 'OpenSans-Regular'
 }
-.header{
+/* .header{
 	background: url("../images/banner.jpg") no-repeat 0px 0px;
 	background-size: cover;
 	min-height:800px;
-}
+} */
 .header-top {
   padding: 1.5em 0;
   background: #aca871;
  }
 .logo{
 	float: left;
+    margin-left: 10em;
 }
 .logo a{
 	display: block;
@@ -893,11 +894,11 @@ p.smith a {
 .top-menu {
     margin-top: 1em;
 }
-.header {
+/* .header {
     min-height: 404px;
  background: url("../images/banner.jpg") no-repeat -155px 0px;
   background-size: cover;
-}
+} */
 .about-section h3,.services-section h3,.gallery h3,.team h3,.blog-section h3,.contact-header h3,.single h2,.top-comments h3, .leave h3 {
     font-size: 1.6em;
 }
@@ -1214,3 +1215,166 @@ p.smith span {
     vertical-align:middle;
     margin-right:10px;
 }
+.stats-section {
+    margin: 80px 0;
+    text-align: center;
+}
+
+.stat-box h2 {
+    font-size: 52px;
+    color: #7aa7ff;
+    margin-bottom: 6px;
+}
+
+.stat-box p {
+    color: #ccc;
+    font-size: 16px;
+}
+.gallery-section {
+    margin-top: 120px;
+}
+
+.gallery-title {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.gallery-subtitle {
+    color: #aaa;
+    margin-bottom: 50px;
+}
+/* =========================
+   MOBILE VIEW FIXES
+   ========================= */
+@media (max-width: 768px) {
+
+  /* Features cards */
+  .features-grid {
+    display: block;
+  }
+
+  .feature-card-animate {
+    min-width: 100% !important;
+    margin-bottom: 30px;
+  }
+
+  /* Stats section */
+  .stats-section {
+    text-align: center;
+  }
+
+  .stat-box {
+    margin-bottom: 25px;
+  }
+
+  .stat-box h2 {
+    font-size: 36px;
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px;
+  }
+
+  .gallery-section h3 {
+    font-size: 2.5em !important;
+  }
+
+  /* Facility section */
+  .facility-inner {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .facility-left img {
+    width: 100%;
+  }
+
+  .facility-right {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/* ===== LOGIN DROPDOWN ===== */
+.login-dropdown {
+  position: relative;
+}
+
+.login-trigger {
+  cursor: pointer;
+}
+
+/* Hide by default */
+.login-menu {
+  display: none;
+  position: absolute;
+  top: 140%;
+  right: 0;
+  z-index: 9999;
+}
+
+/* Show on hover */
+.login-dropdown:hover .login-menu {
+  display: block;
+}
+
+/* Modern card */
+.modern-login {
+  background: #0f0f14;
+  width: 280px;
+  padding: 10px;
+  border-radius: 16px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+}
+
+/* Items */
+.login-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  color: #fff !important;
+  text-decoration: none;
+  transition: background 0.25s ease;
+}
+
+.login-item i {
+  font-size: 22px;
+  color: #7bb8ff;
+  margin-top: 4px;
+}
+
+/* Text */
+.login-item div {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-item span {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Hover */
+.login-item:hover {
+  background: #1a1a22;
+}
+
+/* Divider */
+.modern-login .divider {
+  height: 1px;
+  background: #2a2a35;
+  margin: 8px 0;
+}
+
+/* Arrow animation */
+.login-dropdown:hover .arrow {
+  transform: rotate(180deg);
+}
+
+.arrow {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+
